@@ -1,6 +1,6 @@
 Welcome to the zhyantao.github.io wiki!
 
-## How to run the demo?
+## Usage
 
 ```bash
 cd repo
