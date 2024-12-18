@@ -6,5 +6,5 @@ Welcome to the zhyantao.github.io wiki!
 cd repo
 bundler install
 jekyll build
-jekyll serve -w
+jekyll serve -w --incremental
 ```
