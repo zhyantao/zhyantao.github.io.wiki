@@ -32,5 +32,5 @@ gem install bundler -v 2.4.22
 cd zhyantao.github.io
 bundler install
 jekyll build
-jekyll serve -w --incremental
+jekyll serve
 ```
